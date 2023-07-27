@@ -2,7 +2,7 @@
 
 Find the weapon animation replacer side panel, it has a dragon mace icon. By default it has some example transmogs that show off some of the plugin's features. They are disabled by default; click the eye icon to try them out. Or add, a new transmog set with the green "+" at the top right.
 
-Each transmog set can have 1 or more swaps. Each swap contains items which activates it (default to "Any"), and a list of items to equip to your character ("None" by default). Click these buttons to start adding items, or ctrl-click to remove items you've added. There is also a gear icon, which lets you add animation and projectile swaps. These replace your standing/running and attack animations - important to making weapon swaps look right, or for running around with goofy animation!
+Each transmog set can have 1 or more swaps. Each swap contains items which activates it (default to "Any"), and a list of items to equip to your character ("None" by default). Click these buttons to start adding items, or ctrl-click to remove items you've added. There is also a gear icon, which lets you add animation and projectile swaps. These replace your standing/running and attack animations - important to making weapon swaps look right, or for running around with goofy animations!
 
 # Advanced
 
