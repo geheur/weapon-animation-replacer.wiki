@@ -6,7 +6,7 @@ Each transmog set can have 1 or more swaps. Each swap contains items which activ
 
 # Advanced
 
-## Hide/Show slow
+## Hide/Show slot
 In the item choice dialog for replacement items, you can choose to hide or show slots.
 
 ## Wrong slot equip
