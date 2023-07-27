@@ -7,7 +7,7 @@ Each transmog set can have 1 or more swaps. Each swap contains items which activ
 # Advanced
 
 ## Hide/Show slot
-In the item choice dialog for replacement items, you can choose to hide or show slots. This is useful to hide or show slots which should automatically be hidden but sometimes aren't, typically hair, jaw and arms. Or you can use it to remove your character's legs.
+In the item choice dialog for replacement items, you can choose to hide or show slots. This is useful to hide or show slots which should automatically be hidden but sometimes aren't, typically hair, jaw and arms. Or you can use it to remove your character's legs and torso.
 
 ## Wrong slot equip
 In the item choice dialog, you can right-click an item and choose a slot to put it in. This allows you to equip multiple items of the same slot at the same time, by putting one of them into the wrong slot. Try picking a slot like "arms", "hair", or "jaw", since these are often disabled by helmets and torso equipment anyways. I like to use this to equip monkeys, nest hat, or bunny ears along with a helmet or cape.
